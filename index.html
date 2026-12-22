@@ -4,45 +4,151 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Review Gold Point Jewellers</title>
-<meta property="og:title" content="Rate your experience at Gold Point Jewellers ⭐">
-<meta property="og:description" content="Takes just 10 seconds. Thank you! 💛">
+<meta name="theme-color" content="#fbf3e4">
 <meta property="og:type" content="website">
+<meta property="og:title" content="How was your experience at Gold Point Jewellers?">
+<meta property="og:description" content="Share your honest review on Google. It takes about a minute.">
+<!-- If you rename the repo, change the address in the next line too -->
+<meta property="og:image" content="https://goldpoint1.github.io/gold-poin-review/review-header-light.png">
 <style>
-  body{margin:0;font-family:-apple-system,Segoe UI,Roboto,sans-serif;background:#fffaf0;color:#333;
-       min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center}
-  .card{background:#fff;padding:36px 24px;border-radius:16px;box-shadow:0 4px 20px rgba(0,0,0,.08);
-        max-width:360px;width:88%}
-  h2{color:#8a6d0b;margin:0 0 8px;font-size:22px;line-height:1.4}
-  .stars{font-size:30px;letter-spacing:4px;margin:12px 0}
-  p{margin:6px 0;color:#666}
-  .btn{display:inline-block;margin-top:16px;padding:14px 30px;background:#c9a227;color:#fff;
-       border-radius:10px;text-decoration:none;font-size:18px;font-weight:600}
-  .small{font-size:13px;color:#999;margin-top:18px}
+  *{box-sizing:border-box}
+  body{margin:0;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;
+    padding:20px 20px 28px;text-align:center;color:#4a2a26;overflow-x:hidden;
+    font:16px/1.5 -apple-system,"Segoe UI",Roboto,sans-serif;background:#fbf3e4}
+  .serif{font-family:Georgia,"Noto Serif",serif}
+  #art{width:min(250px,70vw);margin-bottom:8px}
+  #art svg{display:block;width:100%}
+  :focus-visible{outline:3px solid #9a7412;outline-offset:3px}
+  main{width:100%;max-width:380px}
+  h1{font-size:27px;line-height:1.25;font-weight:400;margin:6px 0 8px;color:#6d1423}
+  p{margin:0 0 14px}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:0 0 12px}
+  .chips button{font:inherit;font-size:15px;min-height:44px;padding:8px 14px;border-radius:22px;border:1px solid #cfae62;background:#fffaf0;color:#4a2a26;cursor:pointer}
+  .chips button[aria-pressed=true]{background:#6d1423;border-color:#6d1423;color:#fff}
+  #line{min-height:27px;font-size:18px;color:#6d1423;margin-bottom:12px}
+  .btn{display:block;padding:16px;border-radius:12px;background:#6d1423;color:#fff;text-decoration:none;font-size:18px;font-weight:600}
+  .hint{font-size:14px;color:#6f5650;margin:12px 0 0}
+  .sp{opacity:0;transform-box:fill-box;transform-origin:center}
+  .sp{animation:tw 2.2s ease-in-out infinite}
+  @keyframes tw{0%,100%{opacity:0;transform:scale(.2)}50%{opacity:1;transform:scale(1)}}
+  @media (prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important}.sp{opacity:.9}}
+  #fx{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:5}
+  .party #art{animation:pop .7s cubic-bezier(.2,1.5,.4,1)}
+  @keyframes pop{0%{transform:none}35%{transform:scale(1.14) rotate(-3deg)}65%{transform:scale(1.04) rotate(2deg)}100%{transform:none}}
+  @media (prefers-reduced-motion:reduce){#fx{display:none}}
 </style>
 </head>
 <body>
-  <div class="card">
-    <h2>Thank you for visiting<br>Gold Point Jewellers 💛</h2>
-    <div class="stars">⭐⭐⭐⭐⭐</div>
-    <p>Opening review page…</p>
-    <a id="btn" class="btn" href="https://g.page/r/CT8i3fu58ZonEBE/review">Write a Review</a>
-    <p class="small">If it doesn't open automatically, tap the button above.</p>
-  </div>
-
+<canvas id="fx" aria-hidden="true"></canvas>
+<div id="art"><svg viewBox="0 0 320 236" aria-hidden="true">
+  <defs>
+    <linearGradient id="v" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#96243a"/><stop offset="1" stop-color="#5c0f1d"/></linearGradient>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8e19a"/><stop offset=".5" stop-color="#cf9f2f"/><stop offset="1" stop-color="#8f6912"/></linearGradient>
+    <path id="st" d="M0-11Q1.500-1.500 11 0Q1.500 1.500 0 11Q-1.500 1.500-11 0Q-1.500-1.500 0-11Z"/>
+  </defs>
+  <path d="M72 12H248Q276 12 276 40V164Q276 192 248 192H142L104 226V192H72Q44 192 44 164V40Q44 12 72 12Z" fill="url(#v)"/>
+  <path d="M74 21H246Q267 21 267 42V162Q267 183 246 183H138L113 206V183H74Q53 183 53 162V42Q53 21 74 21Z" fill="none" stroke="url(#g)" stroke-width="2"/>
+  <g transform="translate(160 114) scale(1.080) translate(-160 -160)">
+    <circle cx="160" cy="162" r="33" fill="none" stroke="url(#g)" stroke-width="8"/>
+    <path d="M147 133L152 119H168L173 133Z" fill="url(#g)"/>
+    <path d="M140 106L149 95H171L180 106L160 129Z" fill="#dff1f6"/>
+    <path d="M140 106H180L160 129Z" fill="#b5dbe6"/><path d="M152 106H168L160 129Z" fill="#f4fcff"/>
+    <path d="M149 95L152 106L160 95L168 106L171 95Z" fill="#fff"/>
+  </g>
+  <g fill="#f3cf72">
+    <g transform="translate(212 62)"><use class="sp" href="#st"/></g>
+    <g transform="translate(92 74) scale(.8)"><use class="sp" href="#st" style="animation-delay:.7s"/></g>
+    <g transform="translate(236 130) scale(.7)"><use class="sp" href="#st" style="animation-delay:1.200s"/></g>
+    <g transform="translate(86 150) scale(.6)"><use class="sp" href="#st" style="animation-delay:1.600s"/></g>
+  </g>
+</svg></div>
+<main>
+  <section>
+    <h1 class="serif">How was your experience?</h1>
+    <p>Thank you for shopping at<br>Gold Point Jewellers. What was it for?<br><b>Tap one to share your review.</b></p>
+    <div class="chips">
+      <button aria-pressed="false" data-l="A wedding! Tell us about it.">Wedding</button>
+      <button aria-pressed="false" data-l="Happy anniversary! Tell us about it.">Anniversary</button>
+      <button aria-pressed="false" data-l="A birthday sparkle! Tell us about it.">Birthday</button>
+      <button aria-pressed="false" data-l="How did they like it? Tell us about it.">For family</button>
+      <button aria-pressed="false" data-l="Festive shine! Tell us about it.">Festival</button>
+      <button aria-pressed="false" data-l="The best reason of all. Tell us about it.">Just for me</button>
+    </div>
+    <div id="line" class="serif" aria-live="polite"></div>
+    <a class="btn go" href="https://g.page/r/CT8i3fu58ZonEBE/review">Write a Google review</a>
+    <p class="hint">Not sure what to write? The design, the occasion, or how your visit went. Your honest words help other families choose.</p>
+  </section>
+</main>
 <script>
-  var path = "g.page/r/CT8i3fu58ZonEBE/review";
-  var web = "https://" + path;
-  var target = web;
+  var path = "g.page/r/CT8i3fu58ZonEBE/review", web = "https://" + path, target = web;
+  // Android: open in Chrome, where the customer is usually signed in to Google
+  if (/Android/i.test(navigator.userAgent))
+    target = "intent://" + path + "#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url=" + encodeURIComponent(web) + ";end";
+  document.querySelectorAll(".go").forEach(function(a){ a.href = target; });
 
-  if (/Android/i.test(navigator.userAgent)) {
-    // Open in Chrome, where the customer is already logged in to Google
-    target = "intent://" + path +
-      "#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url=" +
-      encodeURIComponent(web) + ";end";
+  var WAIT = 1300;                      // celebration time before Google opens (1000 = 1 second)
+  var calm = matchMedia("(prefers-reduced-motion:reduce)").matches;
+  var btn = document.querySelector(".btn"), label = btn.textContent, line = document.getElementById("line");
+  var chips = document.querySelectorAll(".chips button"), busy = false, t1, t2;
+
+  // Gold and diamond confetti
+  var cv = document.getElementById("fx"), cx = cv.getContext("2d"), bits = [], raf = 0, last = 0;
+  var colours = ["#cf9f2f", "#f3cf72", "#96243a", "#6d1423", "#e8b4a0"];
+  function burst(x, y){
+    if (calm) return;
+    var d = Math.min(devicePixelRatio || 1, 2);
+    cv.width = innerWidth * d; cv.height = innerHeight * d; cx.setTransform(d, 0, 0, d, 0, 0);
+    for (var i = 0; i < 110; i++){
+      var a = -Math.PI / 2 + (Math.random() - .5) * 2.6, s = 260 + Math.random() * 520;
+      bits.push({x: x, y: y, vx: Math.cos(a) * s, vy: Math.sin(a) * s, r: Math.random() * 6, w: (Math.random() - .5) * 12,
+        s: 5 + Math.random() * 6, gem: i % 5 === 0, c: colours[i % 5], life: 1.7 + Math.random() * .7});
+    }
+    last = performance.now(); cancelAnimationFrame(raf); raf = requestAnimationFrame(tick);
+  }
+  function tick(now){
+    var dt = Math.min((now - last) / 1000, .04); last = now;
+    cx.clearRect(0, 0, innerWidth, innerHeight);
+    bits = bits.filter(function(b){ return b.life > 0 && b.y < innerHeight + 30; });
+    bits.forEach(function(b){
+      b.vx *= 1 - 1.4 * dt; b.vy = b.vy * (1 - 1.4 * dt) + 820 * dt;
+      b.x += b.vx * dt; b.y += b.vy * dt; b.r += b.w * dt; b.life -= dt;
+      cx.save(); cx.translate(b.x, b.y); cx.globalAlpha = Math.min(1, b.life * 2);
+      if (b.gem){                        // small diamond
+        var s = b.s * 1.2; cx.rotate(Math.sin(b.r) * .5);
+        cx.beginPath(); cx.moveTo(-s, -s * .2); cx.lineTo(-s * .55, -s * .75); cx.lineTo(s * .55, -s * .75); cx.lineTo(s, -s * .2); cx.lineTo(0, s); cx.closePath();
+        cx.fillStyle = "#cdeaf3"; cx.fill(); cx.strokeStyle = "#7fb2c7"; cx.lineWidth = 1; cx.stroke();
+      } else {
+        cx.rotate(b.r); cx.scale(1, Math.cos(b.r * 1.7)); cx.fillStyle = b.c; cx.fillRect(-b.s / 2, -b.s * .8, b.s, b.s * 1.6);
+      }
+      cx.restore();
+    });
+    if (bits.length) raf = requestAnimationFrame(tick);
   }
 
-  document.getElementById("btn").href = target;
-  setTimeout(function(){ window.location.href = target; }, 300);
+  function celebrate(el){
+    busy = true;
+    var r = el.getBoundingClientRect();
+    burst(r.left + r.width / 2, r.top + r.height / 2);
+    document.body.classList.remove("party"); void document.body.offsetWidth; document.body.classList.add("party");
+    btn.textContent = "Opening Google review\u2026";
+    t1 = setTimeout(function(){ location.href = target; }, calm ? 600 : WAIT);
+    t2 = setTimeout(reset, WAIT + 2500);  // if the phone blocked it, the button is ready to tap
+  }
+  function reset(){ clearTimeout(t1); clearTimeout(t2); busy = false; btn.textContent = label; }
+  addEventListener("pageshow", function(e){ if (e.persisted) reset(); });
+
+  chips.forEach(function(c){
+    c.onclick = function(){
+      if (busy) return;
+      chips.forEach(function(x){ x.setAttribute("aria-pressed", x === c); });
+      line.textContent = c.dataset.l;
+      celebrate(c);
+    };
+  });
+  btn.onclick = function(e){
+    if (busy){ reset(); return; }         // second tap opens Google at once
+    e.preventDefault(); celebrate(btn);
+  };
 </script>
 </body>
 </html>
